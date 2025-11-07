@@ -1,0 +1,215 @@
+body{
+    height: 100vh;
+    width: 100%;
+}
+.Maincontainer{
+    display: flex;
+    height: 500px;
+    width: 100%;
+}
+.leftcontainer{
+    height: 500px;
+    width: 50%;
+}
+.logo{
+    margin-top: 60px;
+    height: 166.6px;
+    width: 100%;
+   
+}
+.logo img{
+    height: 150px;
+   text-align: center;
+margin-left: 15%;
+}
+h1{
+    margin-left: 12.5%;
+font-size: 25px;
+}
+p{
+    font-size: 20px;
+    margin-left: 25%;
+    color: rgb(162, 162, 163);
+}
+.store{
+    display: flex;
+    width: 25%;
+    height: 50px;
+    margin-left: 25%;
+    transition: transform 0.4s ease;
+    
+}
+.store:hover{
+    transform: scale(1.1);
+}
+.appstore{
+    margin-left: 10%;
+}
+.rightcontainer{
+    display: flex;
+    height: 500px;
+    width: 50%;
+  
+}
+.photo img{
+    width: 500px ;
+    margin-top: 20px;
+    margin-left: 20px;
+     transition: transform 0.4s ease;
+
+}
+.photo img:hover{
+       transform: scale(1.1);
+
+}
+.secondmaincontainer{
+    display: flex;
+   
+    height: 800px;
+    width: 100%;
+}
+.secondleftcontainer{
+    height: 800px;
+    width: 50%;
+  
+}
+.secondleftcontainer img{
+    height: 500px;
+     transition: transform 0.4s ease;
+
+}
+.secondleftcontainer:hover{
+      transform: scale(1.1);
+
+}
+
+.picture img{
+    height: 400px;
+    margin-right:70px;
+    align-items: center;
+}
+.b {
+    text-align: center;
+}
+.b p{
+    margin-left: 20px;
+}
+
+.srcontainer{
+    height: 800px;
+  
+    width: 50%;
+}
+
+.heading{
+margin-left: 200px;
+margin-top: 100px;
+}
+.paragraph{
+    margin-left: 135px; 
+    
+}
+.imege{
+    height: 400px;
+    margin-top: 150px;
+    margin-left: 100px;
+       transition: transform 0.4s ease;
+}
+.imege:hover{
+      transform: scale(1.1);
+
+
+}
+.TMcontainer{
+    height: 800px;
+    width: 100%;
+   
+    display: flex;
+
+    
+}
+.TLcontainer{
+    height: 800px;
+    width: 50%;
+  
+    
+}
+.pic{
+    height: 700px;
+      transition: transform 0.4s ease;
+}
+.pic:hover{
+      transform: scale(1.1);
+}
+.TRcontainer{
+    height: 800px;
+    width: 50%;
+  
+    
+}
+.vpic{
+    width: 70%;
+    margin-top: 160px;
+    margin-right: 40px;
+     transition: transform 0.4s ease;
+    
+}
+.vpic:hover{
+      transform: scale(1.1);
+}
+.headingb{
+    margin-top: 100px;
+    margin-left:150px ;
+
+}
+.paragraphb{
+      margin-left: 125px; 
+}
+.FMcontainer{
+    height: 300px;
+    width: 100%;
+  
+}
+.headingc{
+    justify-content: center;
+    margin-top: 50px;
+    margin-left: 450px;
+    
+    
+}
+.storeb{
+    margin-left: 450px;
+    height: 60px;
+     transition: transform 0.4s ease;
+    
+    
+    
+
+}
+.storeb:hover{
+     transform: scale(1.1);
+}
+.appstoreb{
+    margin-left: 10px;
+    height: 60px;
+      transition: transform 0.4s ease;
+
+}
+.appstoreb:hover{
+  transform: scale(1.1);
+  }
+.paragraphc{
+margin-left: 40%;
+
+}
+a{
+    text-decoration: none;
+}
+.lpic{
+    justify-content: centers;
+    margin-left: 40%;
+     transition: transform 0.4s ease;
+}
+.lpic:hover{
+     transform: scale(1.1);
+}
